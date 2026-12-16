@@ -4,7 +4,7 @@ Every customer site lives in `sites/<slug>/` and deploys as its own free Render 
 
 Nobody edits these by hand. Customers open requests in the portal; the `agent` workflow picks one up, has Claude Code make the change under `AGENTS.md`, checks the result with `agent/validate.mjs` (only that site's folder, no injected scripts, form and footer intact), commits, publishes, and replies to the customer.
 
-- `templates/trades/`: the starting point for a new site (the questionnaire fills it in).
+- `templates/`: component toolkits (form markup, scripts, base CSS) for new sites. The agent uses them for structure but applies the ticket's `designSpec` to create a custom design. No two sites should look the same.
 - `agent/run.mjs`: pick + finish around the AI edit. `node --test agent/validate.test.mjs` for the safety rules.
 - `nightly` workflow: calls the portal's nightly job (domain sync, renewals, reminders, transfers).
 - `uptime` workflow: every 10 minutes checks frontstepsites.com, the portal health check, and every Render static site; a site down twice in a row fails the run, and GitHub emails the failure.
