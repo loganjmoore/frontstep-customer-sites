@@ -1,0 +1,8 @@
+.fss-reviews { max-width: 70ch; margin: 3rem auto; padding: 0 1rem; font: inherit; color: inherit; }
+.fss-reviews h2 { font: inherit; font-size: 1.75em; font-weight: 700; line-height: 1.2; }
+.fss-reviews figure { margin: 1.5rem 0; padding: 1.5rem 0 0; border-top: 1px solid currentColor; }
+.fss-reviews blockquote { margin: .75rem 0; line-height: 1.65; overflow-wrap: anywhere; white-space: pre-line; }
+.fss-reviews figcaption { font-weight: 700; overflow-wrap: anywhere; }
+.fss-reviews a { color: inherit; text-underline-offset: .2em; display: inline-flex; align-items: center; min-height: 48px; }
+.fss-reviews a:hover { text-decoration-thickness: 2px; }
+.fss-reviews a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
