@@ -1,7 +1,7 @@
 :root {
   --livery:#171a1d;
   --ink:#191b1d;
-  --paper:#f2f2ef;
+  --paper:#eef0f2;
   --gold:#ffbc2e;
   --bronze:#815300;
   --font:Barlow,Arial,sans-serif;
@@ -73,7 +73,16 @@ li {padding:.75rem 0;border-bottom:1px solid #20180030}
 h2+ul,.project .columns {margin-top:1.35rem}
 .paper li {padding-left:1.25rem;position:relative}
 .paper li:before {content:'';position:absolute;left:0;top:1.32rem;width:8px;height:8px;background:var(--bronze);transform:skew(-15deg)}
-.divisions img,.photos img {aspect-ratio:1.65;object-position:center 53%;margin-bottom:1.4rem}
+.division-logo {object-fit:contain}
+.split .division-logo {width:min(100%,245px);height:auto;margin-bottom:1rem}
+.warm .division-logo {width:min(100%,500px);mix-blend-mode:multiply}
+.divisions {gap:0;border-block:4px solid var(--gold)}
+.divisions>div {padding:clamp(18px,3vw,42px)}
+.divisions>div:first-child {background:white;border-inline:1px solid #c9cdd1}
+.divisions img {height:clamp(230px,21vw,290px);margin:0 auto 1.5rem}
+.divisions .warm {color:var(--ink)}
+.divisions .warm>a {color:var(--bronze)}
+.photos img {aspect-ratio:1.65;object-position:center 53%;margin-bottom:1.4rem}
 .divisions h2,.posts h2 {font-size:clamp(1.8rem,2.6vw,2.45rem)}
 figure {position:relative}
 figcaption {position:absolute;left:0;bottom:0;padding:.45rem 1.4rem;background:var(--gold);font-weight:700}
@@ -117,6 +126,7 @@ small a {text-decoration:underline}
   .actions {gap:.6rem;margin-top:1.2rem}
   .band .row,.end .row {align-items:flex-start;flex-direction:column}
   .split img {height:auto;max-height:520px}
+  .divisions .warm img {height:auto}
   .gallery {grid-template-columns:1fr 1fr}
   .project img {aspect-ratio:1}
   .btn {padding:.7rem 1rem;font-size:1.1rem}
